@@ -1,0 +1,4 @@
+
+# local data (do not commit)
+data/
+.ipynb_checkpoints/
