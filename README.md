@@ -9,6 +9,6 @@ This project uses tract-level data to predict an economic mobility outcome for B
 ---
 
 ## Data
-### Sources
+### Sources: https://www.census.gov/programs-surveys/ces/data/public-use-data/opportunity-atlas-data-tables.html
 - `tract_outcomes_early.csv` (outcomes / subgroup mobility measures)
 - `tract_covariates.csv` (tract-level contextual covariates)
